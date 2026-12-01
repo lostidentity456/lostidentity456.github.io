@@ -1,0 +1,73 @@
+/* The colours are the colours of the game (scripts/UiTheme.cs). No fonts, scripts or trackers are loaded from other sites. */
+:root {
+  --bg-top: #221b3a;
+  --bg-bottom: #120e1f;
+  --panel: #2a2440;
+  --border: #4b3f70;
+  --ivory: #f4ecd8;
+  --muted: #b3a9c9;
+  --gold: #f2c14e;
+  --gold-hover: #ffd36b;
+  --ember: #c2584f;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--bg-bottom); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(var(--bg-top), var(--bg-bottom)) fixed;
+  color: var(--ivory);
+  font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main, header, footer { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+
+header { padding-top: 32px; text-align: center; }
+
+h1 { margin: 0; font-size: 3rem; letter-spacing: 0.02em; color: var(--ivory); }
+h2 { margin: 2rem 0 0.5rem; font-size: 1.4rem; color: var(--gold); }
+h3 { margin: 1.5rem 0 0.25rem; font-size: 1.1rem; color: var(--ivory); }
+
+.tagline { margin: 0.25rem 0 0; color: var(--muted); font-size: 1.15rem; }
+
+a { color: var(--gold); }
+a:hover { color: var(--gold-hover); }
+a:focus-visible, .button:focus-visible { outline: 3px solid var(--gold-hover); outline-offset: 2px; }
+
+p, li { color: var(--ivory); }
+.muted { color: var(--muted); }
+
+.button {
+  display: inline-block;
+  margin: 0.25rem 0.5rem 0.25rem 0;
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  background: var(--gold);
+  color: #2b1d08;
+  font-weight: 700;
+  text-decoration: none;
+}
+.button:hover { background: var(--gold-hover); color: #2b1d08; }
+.button.soon { background: var(--panel); color: var(--muted); border: 1px solid var(--border); cursor: default; }
+
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 1rem 0; padding: 0; list-style: none; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); }
+
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+th, td { padding: 0.5rem; border: 1px solid var(--border); text-align: left; vertical-align: top; }
+th { background: var(--panel); color: var(--gold); }
+
+.note {
+  margin: 1.5rem 0;
+  padding: 0.75rem 1rem;
+  background: var(--panel);
+  border-left: 4px solid var(--gold);
+  border-radius: 6px;
+}
+.draft { border-left-color: var(--ember); }
+
+footer { padding: 2rem 16px 3rem; text-align: center; color: var(--muted); font-size: 0.95rem; }
+footer a { margin: 0 0.5rem; }
